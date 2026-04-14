@@ -1,6 +1,6 @@
-﻿# FPSTest_CPP Plugins
+﻿# UnrealSkeletonParamCopyTool
 
-这个仓库仅包含 `FPSTest_CPP` 项目的 `Plugins` 文件夹，用于分享与复用动画相关插件。
+这个仓库用于发布 `UnrealSkeletonParamCopyTool` 相关插件代码，当前仅包含 Unreal 项目的 `Plugins` 文件夹，用于分享与复用动画相关插件。
 
 ## 插件说明
 
