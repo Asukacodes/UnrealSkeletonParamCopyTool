@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "AnimNodeSample",
+	"Description": "A sample for animnode development",
+	"Category": "Other",
+	"CreatedBy": "Asuka.W",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AnimNodeSample",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+      
+      
+	]
+}

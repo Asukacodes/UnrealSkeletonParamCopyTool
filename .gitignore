@@ -1,0 +1,16 @@
+﻿# Ignore Unreal generated files in plugin folders
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+Plugins/**/Saved/
+Plugins/**/DerivedDataCache/
+
+# IDE and OS files
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+.DS_Store
+Thumbs.db

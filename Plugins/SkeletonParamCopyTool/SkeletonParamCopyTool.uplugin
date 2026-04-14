@@ -1,0 +1,21 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Skeleton Param Copy Tool",
+	"Description": "Slate editor tool for copying skeleton blend masks and slots.",
+	"Category": "Animation",
+	"CreatedBy": "Cursor Assistant",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"EnabledByDefault": true,
+	"Modules": [
+		{
+			"Name": "SkeletonParamCopyToolEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
