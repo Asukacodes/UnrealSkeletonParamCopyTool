@@ -28,6 +28,10 @@
 5. 点击 `Copy To Targets` 执行复制。
 6. 若需清空目标列表，点击 `Clear Targets`。
 
+## 工具界面截图
+
+![Skeleton Param Copy Tool UI](docs/images/skeleton-param-copy-tool-ui.png)
+
 ## 注意事项
 
 - 该工具会直接修改目标 `Skeleton` 资源，建议先备份或使用版本控制。
